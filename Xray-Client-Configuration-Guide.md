@@ -27,9 +27,20 @@ Add a `DOKODEMO-DOOR` inbound
 This step is critical for routing traffic correctly. Configure the outbound traffic depending on the Xray server's inbound listener. In this case, we use the robust vless+REALITY configuration.
 
 #### VLESS
+ - Add a `VLESS` outbound as a first proxy
+
+![image](https://github.com/user-attachments/assets/43828821-8de6-42d6-bb6d-eaf74c80a5c2)
+
+- Configuration Details:
+   - Server Address: Specify the Xray server's IP address.
+   - Server Port: Set the port used by the Xray server.
+- Add a Client:
+   - Provide the client ID (UUID) that matches the configuration on the remote Xray server.
+   - Ensure the id in the client configuration is identical to the id set on the remote Xray server.
 
 ![image](https://github.com/user-attachments/assets/e2ea3fef-0596-49d4-a567-58a79caa2784)
-- **Network **- select `tcp`
+
+- **Network** - select `tcp`
 - **Security** - select `REALITY`
 
 ![image](https://github.com/user-attachments/assets/2ee712d9-605e-4d89-9aac-ceef7d9e6a2c)
