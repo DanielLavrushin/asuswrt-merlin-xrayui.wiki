@@ -3,33 +3,42 @@ This guide explains the structure and functionality of the provided Xray client 
 ## DNS Settings
 Keep the DNS settings as provided:
 
-![image](https://github.com/user-attachments/assets/031929b7-b71a-40f4-b563-fecb2594185c)
+![image](https://github.com/user-attachments/assets/c246e4bc-0878-44c1-a995-64d6f9f355e9)
 
-add 3 `simple` server items (click manage button inside the  `servers` row)
-- `https+local://dns.google/dns-query`
-- `1.1.1.1`
-- `8.8.8.8`
+- Ensure the tag field has some value, e.g. `dnsQuery`
+- add 1 `simple` server item (click manage button inside the  `servers` row)
+  - `https+local://dns.google/dns-query`
 
-![image](https://github.com/user-attachments/assets/4a8e6e57-202c-42dd-8bef-91666f871c61)
+![image](https://github.com/user-attachments/assets/a829792a-9220-4e00-93f2-b32ba64eaf47)
 
 ## Inbounds
 Add a `DOKODEMO-DOOR` inbound
-- **Port**: Use a port number, e.g., `58549`.
-- **Tag**: Assign a tag (or keep the default one).
+- **Tag**: Assign a tag e.g. `all-in` (or keep the default one).
+- **Port**: Use any available port number on your router, e.g., `5599`.
 - **Network**: Select `tcp,udp`.
 - **Follow Redirect**: Ensure this option is checked.
 
-![image](https://github.com/user-attachments/assets/97ac3053-bcaa-453b-bd49-64088ac6ab9b)
+![image](https://github.com/user-attachments/assets/00a9241e-47d3-4799-886d-e0c078309230)
+
+### Sniffing
+Enable sniffing for the DOKODEMO inbound (press `sniffing` button next to it):
+
+![image](https://github.com/user-attachments/assets/a7115a98-7922-44fe-b186-ec3e3cf9152b)
 
 ## Outbounds
 
 ### Main outbound proxy
 This step is critical for routing traffic correctly. Configure the outbound traffic depending on the Xray server's inbound listener. In this case, we use the robust vless+REALITY configuration.
 
-#### VLESS
- - Add a `VLESS` outbound as a first proxy
+#### FREEDOM Outbound
+Add the first outbound - `FREEDOM` protocol.
 
-![image](https://github.com/user-attachments/assets/43828821-8de6-42d6-bb6d-eaf74c80a5c2)
+![image](https://github.com/user-attachments/assets/aeb53032-6ece-4042-8615-343a3cf47b23)
+
+#### VLESS Outbound
+Add a `VLESS` outbound as a first proxy
+
+![image](https://github.com/user-attachments/assets/bfb8b3a2-6bf7-4835-97de-6befe1ee55d8)
 
 - Configuration Details:
    - Server Address: Specify the Xray server's IP address.
@@ -38,28 +47,29 @@ This step is critical for routing traffic correctly. Configure the outbound traf
    - Provide the client ID (UUID) that matches the configuration on the remote Xray server.
    - Ensure the id in the client configuration is identical to the id set on the remote Xray server.
 
-![image](https://github.com/user-attachments/assets/e2ea3fef-0596-49d4-a567-58a79caa2784)
+#### Transport settings
+Next, press the `transport` button to configure transport and security for the outbound.
+
+![image](https://github.com/user-attachments/assets/aead9854-85bc-4a61-856f-ae078c1831ef)
 
 - **Network** - select `tcp`
 - **Security** - select `REALITY`
 
-![image](https://github.com/user-attachments/assets/2ee712d9-605e-4d89-9aac-ceef7d9e6a2c)
+Then select `REALITY` from the dropdown and press `settings` button.
 
-REALITY Settings:
+#### REALITY Settings:
 - **Server Name**: Specify the server name, e.g., dl.google.com.
 - **Short ID**: Must match the server-side configuration.
 - **Public Key**: Provided by the server.
 - **Fingerprint**: Defines the fingerprint of the TLS Client Hello message. 
-   - Use `chrome` or another valid fingerprint based on your setup.
 
-### Second proxy
-#### FREEDOM protocol
-Add a second outbound with the `FREEDOM` protocol. Ensure this is second in the outbound order.
+<quote>Important to set the exact server name that is specified in the `dest` property of the server side config.</quote>
 
-![image](https://github.com/user-attachments/assets/c19a7248-a0c0-466c-95ff-38ea8a1a1e21)
+![image](https://github.com/user-attachments/assets/f57f5461-750b-4328-85d0-e1ccef57e959)
 
-### Third proxy
-#### BLACKHOLE protocol
+### BLACKHOLE protocol
 Add a third outbound with the `BLACKHOLE` protocol. Use this to block unwanted traffic.
 
-![image](https://github.com/user-attachments/assets/d128a8d1-a5bb-4f57-8afa-19071e80734f)
+![image](https://github.com/user-attachments/assets/b064c38e-03c8-4d4f-b5f0-88ce74f7faaa)
+
+Apply the changes.
