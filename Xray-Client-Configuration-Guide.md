@@ -87,10 +87,10 @@ You can use XRAYUI to download and setup community list by pressing the `update 
 
 ![image](https://github.com/user-attachments/assets/96986236-6221-4e9f-acd7-73a26f87b8dc)
 
-### Rules
+## Rules
 The configuration of routing rules depends on your specific scenario and how you intend to manage network traffic through the router. Below are examples of common setups.
 
-#### Scenario 1: Forward All Traffic to Proxy
+### Scenario 1: Forward All Traffic to Proxy
 For a simple setup, you can forward all traffic to an outbound proxy:
 
 - Add a new rule.
@@ -100,7 +100,7 @@ For a simple setup, you can forward all traffic to an outbound proxy:
 
 ![image](https://github.com/user-attachments/assets/e60bfcfd-b439-4a2b-bd85-ea4ad3a21f23)
 
-#### Scenario 2: Proxy YouTube Traffic
+### Scenario 2: Proxy YouTube Traffic
 
 In this scenario, YouTube traffic is routed through the proxy, while all other traffic is sent directly.
 
