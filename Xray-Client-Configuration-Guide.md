@@ -72,4 +72,47 @@ Add a third outbound with the `BLACKHOLE` protocol. Use this to block unwanted t
 
 ![image](https://github.com/user-attachments/assets/b064c38e-03c8-4d4f-b5f0-88ce74f7faaa)
 
+
+## Routing rules
+We need to define some rules to split domestic and foreign traffic. Xray can use its internal mechanisms to determine the traffic from different regions and then send them to different outbound proxies.
+
+Be aware of the rules ordering, it is crucual for a correct setup.
+
+![image](https://github.com/user-attachments/assets/92b10a81-c6d4-4593-ab0d-1a689fb5870a)
+
+### Common domain lists
+The  list contains some common domain names & ips, which can be used as `geosite:token` to perform routing or DNS filtering for domain names/ips that match those in the file.
+
+You can use XRAYUI to download and setup community list by pressing the `update metadata` button in the Routing section
+
+![image](https://github.com/user-attachments/assets/96986236-6221-4e9f-acd7-73a26f87b8dc)
+
+### Rules
+The configuration of routing rules depends on your specific scenario and how you intend to manage network traffic through the router. Below are examples of common setups.
+
+#### Scenario 1: Forward All Traffic to Proxy
+For a simple setup, you can forward all traffic to an outbound proxy:
+
+- Add a new rule.
+- Select proxy (e.g., vless) as the outbound.
+- Apply the rule to all inbounds.
+- Save the rule.
+
+![image](https://github.com/user-attachments/assets/e60bfcfd-b439-4a2b-bd85-ea4ad3a21f23)
+
+#### Scenario 2: Proxy YouTube Traffic
+
+In this scenario, YouTube traffic is routed through the proxy, while all other traffic is sent directly.
+
+#### First: Create a YouTube-Specific Rule
+Add a rule to route all YouTube traffic through the proxy.
+
+![image](https://github.com/user-attachments/assets/e812241c-20ab-420a-88b6-b17614e6d669)
+
+####Second: Create a Rule for All Other Traffic
+
+Although not required if your first outbound is set to `direct` (e.g., `FREEDOM`), adding this ensures clarity.
+
+![image](https://github.com/user-attachments/assets/ff83feda-ac84-419a-857e-2f5fbbe8e840)
+
 Apply the changes.
