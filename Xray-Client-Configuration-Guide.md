@@ -73,7 +73,7 @@ Add a third outbound with the `BLACKHOLE` protocol. Use this to block unwanted t
 ![image](https://github.com/user-attachments/assets/b064c38e-03c8-4d4f-b5f0-88ce74f7faaa)
 
 
-## Routing rules
+# Routing rules
 We need to define some rules to split domestic and foreign traffic. Xray can use its internal mechanisms to determine the traffic from different regions and then send them to different outbound proxies.
 
 Be aware of the rules ordering, it is crucual for a correct setup.
