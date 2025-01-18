@@ -109,7 +109,7 @@ Add a rule to route all YouTube traffic through the proxy.
 
 ![image](https://github.com/user-attachments/assets/e812241c-20ab-420a-88b6-b17614e6d669)
 
-####Second: Create a Rule for All Other Traffic
+#### Second: Create a Rule for All Other Traffic
 
 Although not required if your first outbound is set to `direct` (e.g., `FREEDOM`), adding this ensures clarity.
 
