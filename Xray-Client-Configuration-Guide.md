@@ -32,7 +32,7 @@ This step is critical for routing traffic correctly. Configure the outbound traf
 ### FREEDOM Outbound
 Add the first outbound - `FREEDOM` protocol.
 
-![image](https://github.com/user-attachments/assets/aeb53032-6ece-4042-8615-343a3cf47b23)
+![image](https://github.com/user-attachments/assets/e58f31ee-0625-414a-aec3-09dd6b162afd)
 
 ### VLESS Outbound
 Add a `VLESS` outbound as a first proxy
