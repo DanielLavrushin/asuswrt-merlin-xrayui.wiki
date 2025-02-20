@@ -1,17 +1,20 @@
 # What Is the B/R Policy?
-The **Bypass/Redirect Policy** lets you fine-tune how traffic is handled by Xray on a per-port or per-device (MAC address) basis.
+The `Bypass/Redirect Policy` allows you to fine-tune how traffic is handled by Xray on a per-port or per-device (MAC address) basis.
 
 - **Bypass** means traffic does **not** go through Xray by default, unless you explicitly specify certain ports to be redirected.
 - **Redirect** means traffic **does** go through Xray by default, unless you explicitly exclude certain ports.
 
-> B/R Policies are rules applied just before traffic is routed to the Xray service.
+> B/R Policies are rules applied just before traffic is routed through the Xray service.
 
 # Why Use It?
 
-You might have devices or applications that you do **not** want to proxy—perhaps internal services or local game servers.  
-Conversely, you might only want to proxy specific ports (e.g., `443`) and leave all other traffic untouched.  
-Or, you may need a particular device (e.g., your PC) to be redirected to Xray, while excluding certain services or ports.  
-This flexible policy system lets you achieve all of these scenarios.
+You might have devices or applications that you do not want to proxy—perhaps internal services or local game servers.
+
+Conversely, you might want to proxy only specific ports (e.g., `443`) while leaving all other traffic untouched.
+
+Or, you may need a particular device (e.g., your PC) to be fully redirected to Xray, while excluding certain ports for that device.
+
+This flexible policy system lets you achieve all these scenarios and more.
 
 # Policy Schema
 ![image](https://github.com/user-attachments/assets/6b683210-a3d3-420b-8a4b-96cbfe99e6ca)
