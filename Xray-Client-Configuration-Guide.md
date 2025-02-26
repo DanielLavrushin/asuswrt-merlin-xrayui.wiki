@@ -62,7 +62,8 @@ Then select `REALITY` from the dropdown and press `settings` button.
 - **Public Key**: Provided by the server.
 - **Fingerprint**: Defines the fingerprint of the TLS Client Hello message. 
 
->Important to set the exact server name that is specified in the `dest` property of the server side config.
+> [!IMPORTANT]
+> Important to set the exact server name that is specified in the `dest` property of the server side config.
 
 ![image](https://github.com/user-attachments/assets/f57f5461-750b-4328-85d0-e1ccef57e959)
 
