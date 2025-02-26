@@ -76,10 +76,12 @@ Add a third outbound with the `BLACKHOLE` protocol. Use this to block unwanted t
 # Routing rules
 We need to define some rules to split domestic and foreign traffic. Xray can use its internal mechanisms to determine the traffic from different regions and then send them to different outbound proxies.
 
+> [!CAUTION]
 >Be aware of the rules ordering, it is crucual for a correct setup.
 
 ![image](https://github.com/user-attachments/assets/92b10a81-c6d4-4593-ab0d-1a689fb5870a)
 
+> [!TIP]
 > ### Common domain lists
 > The  list contains some common domain names & ips, which can be used as `geosite:token` to perform routing or DNS filtering for domain names/ips that match those in the file.
 
