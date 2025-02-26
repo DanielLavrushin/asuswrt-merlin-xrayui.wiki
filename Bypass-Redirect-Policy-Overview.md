@@ -21,8 +21,10 @@ This flexible policy system lets you achieve all these scenarios and more.
 
 To manage B/R Policies, click the **Manage** button in the **Routing** section.
 
+> [!CAUTION] 
 > By default, if no rules are specified, a dynamic general rule is applied: **all traffic is redirected** to the Xray process.  
 > If you add at least one rule, any traffic not covered by a rule will **bypass** Xray.
+> This means it is advisable to add a general `redirect` policy at the end of the list. This will ensure that all traffic from any other devices or ports falls back to the Xray service.
 
 # Examples
 Below is a table arranged from the simplest configuration (only setting a mode) to more detailed ones (specifying ports and devices). This helps illustrate how different combinations change the final behavior.
