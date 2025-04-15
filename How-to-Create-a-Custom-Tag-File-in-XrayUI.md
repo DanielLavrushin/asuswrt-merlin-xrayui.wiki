@@ -12,7 +12,7 @@ XrayUI use so called tag-files that you maintain via the Geosite Tag Manager in 
 /opt/share/xrayui/data
 ```
 > [!CAUTION] 
-> There is a limit in characters to submit from the web interface, so big lists are not allowed. If you need to place a very big list, just > create your text file in this directory manually.
+> There is a limit in characters to submit from the web interface, so big lists are not allowed. If you need to place a very big list, just  create your text file in this directory manually.
 
 This file is automatically rebuilt through the web interface whenever you make changes to your custom tag files.
 
@@ -45,4 +45,4 @@ Follow these steps:
 - Your tag will now be available via: `ext:xrayui:mystelist`.
 
 > [!NOTE] 
-> You can find inspiration from the [domain-list-community repository](https://github.com/v2fly/domain-list-community/tree/master/data).
+> You can get the inspiration from the [domain-list-community repository](https://github.com/v2fly/domain-list-community/tree/master/data).
