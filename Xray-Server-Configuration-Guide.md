@@ -39,7 +39,7 @@ With inbounds configured, it’s time to set up outbounds. Outbounds define how 
 
 #### FREEDOM Outbound
 
-![image](https://github.com/user-attachments/assets/2e367cf5-cf3d-4869-9228-a85d5f804796)
+![image](https://github.com/user-attachments/assets/c25cf342-18b7-4e3c-b329-2002bc374ca3)
 
 The `FREEDOM` outbound is used to allow unrestricted traffic to flow directly to its destination.
 - Add a new outbound and select `FREEDOM` as the protocol.
