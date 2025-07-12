@@ -29,6 +29,7 @@ opkg install openssh-sftp-server
 # Install & Run
 - Install dependencies:
 ```
+npm install pnpm -g
 pnpm install
 ```
 
