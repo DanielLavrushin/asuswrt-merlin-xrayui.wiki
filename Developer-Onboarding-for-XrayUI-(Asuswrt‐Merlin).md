@@ -15,7 +15,7 @@ cd asuswrt-merlin-xrayui
 ```
 
 # Environment Setup
--  Create a `.env` file in the project root:
+-  Create a `.env` file (or copy and rename `.env.example`) in the project root:
 ```
 SFTP_ROUTER=<router_ip_or_hostname>
 SFTP_USERNAME=<router_username>
@@ -29,12 +29,12 @@ opkg install openssh-sftp-server
 # Install & Run
 - Install dependencies:
 ```
-npm install
+pnpm install
 ```
 
 - Start development build & watch for changes:
 ```
-npm run watch
+pnpm watch
 ```
 This command builds the project in development mode and automatically syncs the files to the router via SFTP.
 
